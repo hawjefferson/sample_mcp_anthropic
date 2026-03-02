@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "vanta": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@vantasdk/vanta-mcp-server"
+      ],
+      "env": {
+        "VANTA_ENV_FILE": "/Users/jeffersonhaw/Documents/vanta-mcp-server/.env"
+      }
+    },
+     "aws": {
+      "command": "uvx",
+      "args": ["aws-mcp"],
+      "env": {
+        "AWS_PROFILE": "jhaw"
+      }
+    }
+  },
+  "preferences": {
+    "coworkScheduledTasksEnabled": false,
+    "sidebarMode": "chat",
+    "coworkWebSearchEnabled": true
+  }
+}
